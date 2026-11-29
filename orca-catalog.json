@@ -1,0 +1,73 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-catalog.v2.schema.json",
+  "catalogVersion": 2,
+  "name": "LKL PMStudio Plugins",
+  "owner": "lklbescooperation",
+  "plugins": [
+    {
+      "id": "lklbescooperation.prompt-optimizer",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/lklBESCooperation/PromptOptimizer.git",
+        "ref": "main"
+      },
+      "description": "In-place prompt refinement with streaming preview, quick mode picker popover, custom system prompts, reusable variables, and model routing.",
+      "categories": [
+        "productivity",
+        "ai",
+        "official"
+      ],
+      "releases": [
+        {
+          "version": "1.2.0",
+          "commit": "d09707a8b4d468b098ca60d1d5f5dc76c5e6497f",
+          "contentHash": "1dfc7012c7db2482700def3bb7c2879bd9ffa89cca252aa0a3ecb212418c54c5",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Prompt Optimizer",
+          "license": "MIT",
+          "repository": "https://github.com/lklBESCooperation/PromptOptimizer",
+          "homepage": "https://github.com/lklBESCooperation/PromptOptimizer",
+          "updatedAt": "2026-11-29",
+          "changelog": "独立建仓与官方 Catalog 分发，支持检查更新、自动更新与自由卸载；完整重构聊天输入栏优化浮层边距、圆角、自适应高度与键盘焦点交互。",
+          "contributes": [
+            {
+              "kind": "pages",
+              "name": "Prompt Optimizer"
+            },
+            {
+              "kind": "composerActions",
+              "name": "一键优化提示词"
+            },
+            {
+              "kind": "composerActions",
+              "name": "选择优化模式"
+            }
+          ],
+          "capabilities": [
+            "composer:prompt",
+            "storage:own",
+            "settings:own",
+            "secrets:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lklbescooperation.prompt-optimizer/icon.png",
+              "alt": "Prompt Optimizer",
+              "sha256": "1c24e3a087b184017c4c9146d73f8b5a7e8a5c1ff6051126d6280df776ffcc00",
+              "width": 256,
+              "height": 256
+            },
+            "cover": {
+              "path": "assets/lklbescooperation.prompt-optimizer/cover.png",
+              "alt": "Prompt Optimizer 插件介绍封面：展示输入框一键优化、快速模式选择弹层及多模型路由配置",
+              "sha256": "428c08cb69a42e14b79528f5dc4ce330e80c20f7ce38d762bf5f3ed4fefb5d02",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

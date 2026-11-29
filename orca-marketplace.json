@@ -1,0 +1,20 @@
+{
+  "name": "LKL PMStudio Plugins",
+  "owner": "lklbescooperation",
+  "plugins": [
+    {
+      "id": "lklbescooperation.prompt-optimizer",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/lklBESCooperation/PromptOptimizer.git",
+        "ref": "main"
+      },
+      "description": "In-place prompt refinement with streaming preview, quick mode picker popover, custom system prompts, reusable variables, and model routing.",
+      "categories": [
+        "productivity",
+        "ai",
+        "official"
+      ]
+    }
+  ]
+}

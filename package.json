@@ -1,0 +1,13 @@
+{
+  "name": "@lklbescooperation/pmstudio-plugins",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/sync-plugin-release.mjs --check",
+    "sync": "node scripts/sync-plugin-release.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
