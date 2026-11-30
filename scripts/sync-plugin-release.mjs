@@ -211,6 +211,14 @@ function validateCatalogAndLegacy() {
       if (release.images?.cover) {
         verifyImageRef(release.images.cover, `${plugin.id}@${release.version} cover`)
       }
+      if (release.images?.screenshots !== undefined) {
+        if (!Array.isArray(release.images.screenshots) || release.images.screenshots.length > 6) {
+          throw new Error(`${plugin.id}@${release.version} screenshots must be an array of at most 6 items`)
+        }
+        for (const [index, shot] of release.images.screenshots.entries()) {
+          verifyImageRef(shot, `${plugin.id}@${release.version} screenshots[${index}]`)
+        }
+      }
     }
   }
 
@@ -244,7 +252,7 @@ function buildContributesSummary(contributes) {
 function syncPluginRelease(pluginDirRaw, options) {
   const pluginDir = resolve(process.cwd(), pluginDirRaw)
   const manifest = readJson(join(pluginDir, 'orca-plugin.json'), 'orca-plugin.json')
-  const pluginKey = `${manifest.publisher}.${manifest.id}`
+  const pluginKey = `${EXPECTED_OWNER}.${manifest.id}`
   const dirty = execFileSync('git', ['status', '--porcelain'], { cwd: pluginDir, encoding: 'utf8' }).trim()
   if (dirty) {
     throw new Error(`Source plugin directory ${pluginDir} has uncommitted changes`)
@@ -280,6 +288,21 @@ function syncPluginRelease(pluginDirRaw, options) {
       sha256: createHash('sha256').update(bytes).digest('hex'),
       ...dims
     }
+  }
+  if (Array.isArray(manifest.screenshots) && manifest.screenshots.length > 0) {
+    images.screenshots = manifest.screenshots.map((shot, idx) => {
+      const filename = `screenshot-${idx}.png`
+      const dest = join(assetDirAbs, filename)
+      cpSync(join(pluginDir, shot.path), dest)
+      const bytes = readFileSync(dest)
+      const dims = readPngDimensions(bytes, `screenshots[${idx}]`)
+      return {
+        path: `${assetDirRel}/${filename}`,
+        alt: shot.alt,
+        sha256: createHash('sha256').update(bytes).digest('hex'),
+        ...dims
+      }
+    })
   }
 
   const releaseEntry = {

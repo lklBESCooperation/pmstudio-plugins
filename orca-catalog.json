@@ -19,6 +19,50 @@
       ],
       "releases": [
         {
+          "version": "1.3.1",
+          "commit": "761ad198e97da74674b3c8f80f36fdeb80687b7b",
+          "contentHash": "960c1ff93dfe69c8503558127a54da2ea3953d71cb0ee29e22bdbf0c870d337b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "提示词优化",
+          "license": "MIT",
+          "repository": "https://github.com/lklBESCooperation/PromptOptimizer",
+          "homepage": "https://github.com/lklBESCooperation/PromptOptimizer",
+          "updatedAt": "2026-11-30",
+          "contributes": [
+            {
+              "kind": "composerActions",
+              "name": "提示词优化"
+            },
+            {
+              "kind": "pages",
+              "name": "提示词优化"
+            }
+          ],
+          "capabilities": [
+            "composer:prompt",
+            "storage:own",
+            "settings:own",
+            "secrets:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lklbescooperation.prompt-optimizer/icon.png",
+              "alt": "提示词优化",
+              "sha256": "1c24e3a087b184017c4c9146d73f8b5a7e8a5c1ff6051126d6280df776ffcc00",
+              "width": 256,
+              "height": 256
+            },
+            "cover": {
+              "path": "assets/lklbescooperation.prompt-optimizer/cover.png",
+              "alt": "提示词优化插件介绍封面：展示输入框快速模式选择弹层及多模型路由配置",
+              "sha256": "428c08cb69a42e14b79528f5dc4ce330e80c20f7ce38d762bf5f3ed4fefb5d02",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        },
+        {
           "version": "1.2.0",
           "commit": "d09707a8b4d468b098ca60d1d5f5dc76c5e6497f",
           "contentHash": "1dfc7012c7db2482700def3bb7c2879bd9ffa89cca252aa0a3ecb212418c54c5",
@@ -66,6 +110,269 @@
               "height": 1000
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "lklbescooperation.pm-spec",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/lklBESCooperation/orca-plugin-pm-spec.git",
+        "ref": "main"
+      },
+      "description": "结构化产品需求规格：校验、AI 现状感知预检、评审快照与网页评审回流。",
+      "categories": [
+        "productivity",
+        "ai",
+        "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.3",
+          "commit": "d2a033537c09063768fe0068b39baaf07282e948",
+          "contentHash": "5950708ec8cb5cec526cc485655c2618bbb219a08c966d8fbd6138d423ccccd1",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "需求中心",
+          "license": "MIT",
+          "repository": "https://github.com/lklBESCooperation/orca-plugin-pm-spec",
+          "homepage": "https://github.com/lklBESCooperation/orca-plugin-pm-spec",
+          "updatedAt": "2026-11-30",
+          "contributes": [
+            {
+              "kind": "pages",
+              "name": "需求中心"
+            },
+            {
+              "kind": "commands",
+              "name": "需求中心：打开面板"
+            },
+            {
+              "kind": "commands",
+              "name": "需求中心：新建需求"
+            },
+            {
+              "kind": "commands",
+              "name": "需求中心：校验当前需求"
+            },
+            {
+              "kind": "commands",
+              "name": "需求中心：发起 AI 预检"
+            },
+            {
+              "kind": "commands",
+              "name": "需求中心：保存评审快照"
+            },
+            {
+              "kind": "commands",
+              "name": "需求中心：发布评审链接"
+            },
+            {
+              "kind": "commands",
+              "name": "需求中心：同步评审意见"
+            },
+            {
+              "kind": "settings",
+              "name": "分享网关地址"
+            },
+            {
+              "kind": "settings",
+              "name": "AI 预检使用的智能体"
+            },
+            {
+              "kind": "settings",
+              "name": "AI 预检超时（分钟）"
+            },
+            {
+              "kind": "settings",
+              "name": "同时运行的 AI 预检上限"
+            },
+            {
+              "kind": "settings",
+              "name": "评审链接有效期（天）"
+            },
+            {
+              "kind": "settings",
+              "name": "评审意见同步间隔（秒）"
+            },
+            {
+              "kind": "settings",
+              "name": "记录本地试点指标"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "notifications:show",
+            "storage:own",
+            "settings:own",
+            "secrets:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lklbescooperation.pm-spec/icon.png",
+              "alt": "需求中心",
+              "sha256": "857f0a9b00a72a0304e3e1700eaf73f0b67a06cf0d714d86e58e350098528a68",
+              "width": 256,
+              "height": 256
+            },
+            "cover": {
+              "path": "assets/lklbescooperation.pm-spec/cover.png",
+              "alt": "需求中心 (LKL · PM-Spec)：结构化产品需求规格校验、AI 现状感知预检与评审快照",
+              "sha256": "a277792a9f3b25d505eeef30085a02de9d19be8b6b3c70a8f00315132e7ba860",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lklbescooperation.prototype-studio",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/lklBESCooperation/orca-plugin-design.git",
+        "ref": "lkl"
+      },
+      "description": "Design projects in Orca powered by Open Artifact: 9 built-in artifact types, custom .oatype support, and legacy .design/ compatibility in one gallery tab.",
+      "categories": [
+        "design",
+        "productivity",
+        "official"
+      ],
+      "releases": [
+        {
+          "version": "0.3.6",
+          "commit": "864a7b91943acb50a9fa4cef5a1509b6c4075bd3",
+          "contentHash": "8b88902611cd03c4530bb711af22aab4406729caa89f0935081709469d7d706f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "设计中心",
+          "license": "MIT",
+          "homepage": "https://github.com/lklBESCooperation/orca-plugin-design",
+          "updatedAt": "2026-11-30",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Open Design Canvas Editor"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Slides Editor"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Design System Editor"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Motion Editor"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Data Dashboard Editor"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Design Gallery"
+            },
+            {
+              "kind": "pages",
+              "name": "设计中心"
+            },
+            {
+              "kind": "newFiles",
+              "name": "HTML Prototype (.proto.html)"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lklbescooperation.prototype-studio/icon.png",
+              "alt": "设计中心",
+              "sha256": "b73953997edbbe05ee8f3e64365f8518d6913313e0a75804537ca38200b678eb",
+              "width": 128,
+              "height": 128
+            },
+            "cover": {
+              "path": "assets/lklbescooperation.prototype-studio/cover.png",
+              "alt": "设计中心 项目库：设计工具入口与作品卡片",
+              "sha256": "b2c31787397e8916c3dae5217b8b65749fb698957573de2ff36c41879e6d7793",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/lklbescooperation.prototype-studio/screenshot-0.png",
+                "alt": "项目库页面：新建入口与作品卡片",
+                "sha256": "8a2497747767e3345a564ad2f6958cab79fad0604073ae79f7a133ea4d01d154",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lklbescooperation.prototype-studio/screenshot-1.png",
+                "alt": "画布编辑器：无限画布与工具栏",
+                "sha256": "b7aa9266c319b6579df94d5b3b5870d1a5bb88878f765853f60eca280533b0fc",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "repository": "https://github.com/lklBESCooperation/orca-plugin-design"
+        }
+      ]
+    },
+    {
+      "id": "lklbescooperation.skills-manager",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/lklBESCooperation/skills-manager.git",
+        "ref": "main"
+      },
+      "description": "Unified Skills Vault, Packs, Marketplace & Read-Only Plugin Skills workbench across all PMStudio agents.",
+      "categories": [
+        "productivity",
+        "ai",
+        "official"
+      ],
+      "releases": [
+        {
+          "version": "0.3.2",
+          "commit": "cc766756eca434ccce83a6f264c77ebd8012f92a",
+          "contentHash": "6229065a387a3bf4e34db5070727260e9305df4d602168823ec812c7e3853d3f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Skills Manager",
+          "updatedAt": "2026-11-30",
+          "contributes": [
+            {
+              "kind": "pages",
+              "name": "Skills Manager"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "settings:own",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lklbescooperation.skills-manager/cover.png",
+              "alt": "Skills Manager 技能工作台：已安装技能列表、在线市场与技能包审计",
+              "sha256": "75416e9a69d7dcb88c58c77f4877d6b869d1bae500d846cbe29687fd1383864b",
+              "width": 1600,
+              "height": 1000
+            }
+          },
+          "repository": "https://github.com/lklBESCooperation/skills-manager",
+          "homepage": "https://github.com/lklBESCooperation/skills-manager"
         }
       ]
     }

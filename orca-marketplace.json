@@ -15,6 +15,48 @@
         "ai",
         "official"
       ]
+    },
+    {
+      "id": "lklbescooperation.pm-spec",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/lklBESCooperation/orca-plugin-pm-spec.git",
+        "ref": "main"
+      },
+      "description": "结构化产品需求规格：校验、AI 现状感知预检、评审快照与网页评审回流。",
+      "categories": [
+        "productivity",
+        "ai",
+        "official"
+      ]
+    },
+    {
+      "id": "lklbescooperation.prototype-studio",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/lklBESCooperation/orca-plugin-design.git",
+        "ref": "lkl"
+      },
+      "description": "Design projects in Orca powered by Open Artifact: 9 built-in artifact types, custom .oatype support, and legacy .design/ compatibility in one gallery tab.",
+      "categories": [
+        "design",
+        "productivity",
+        "official"
+      ]
+    },
+    {
+      "id": "lklbescooperation.skills-manager",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/lklBESCooperation/skills-manager.git",
+        "ref": "main"
+      },
+      "description": "Unified Skills Vault, Packs, Marketplace & Read-Only Plugin Skills workbench across all PMStudio agents.",
+      "categories": [
+        "productivity",
+        "ai",
+        "official"
+      ]
     }
   ]
 }
